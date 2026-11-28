@@ -169,8 +169,8 @@ This project was previously deployed and verified live in a shared hosting envir
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Kevin-coder-svg/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/kevinwy06-GT/phonedex-service-center-dashboard.git
+   cd phonedex-service-center-dashboard
    ```
 
 2. **Install dependencies**
@@ -226,4 +226,4 @@ To test the **Staff** and **Customer** roles locally:
 ## Author
 
 **Kevin William Yuwono**  
-- GitHub: [@Kevin-coder-svg](https://github.com/Kevin-coder-svg)
+- GitHub: [@kevinwy06-GT](https://github.com/kevinwy06-GT)
